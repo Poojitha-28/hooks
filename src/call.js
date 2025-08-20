@@ -4,7 +4,7 @@ let name={
 }
 let printfullname=function(hometown,state)
 {
-    console.log(this.firstname);
+    // console.log(this.firstname);
 }
 let printMyName= printfullname.MyBind(name);
 
